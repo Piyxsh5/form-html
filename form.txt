@@ -1,0 +1,34 @@
+<html>
+<head>
+<title>Page Title</title>
+</head>
+<body>
+<form>
+Project Name :- &nbsp
+<input type="text" values ="first name" minlength="2" maxlength="25" placeholder="Enter name here">
+<br> <br>
+Date of submission :- &nbsp&nbsp&nbsp
+<input type="date" values="date" placeholder="Enter date here">
+<br> <br> 
+Roll No. :- &nbsp&nbsp&nbsp&nbsp&nbsp
+<input type="text" values="roll no" placeholder="Enter roll no.">
+<br> <br>
+Project Subject :- English
+<input type="radio" id="english" name="subject" values="English">
+Science
+<input type="radio" id="subject" name="subject" values="Science">
+Maths
+<input type="radio" id="maths" name="subject" values="Maths">
+<br> <br> 
+Description about your project:- &nbsp&nbsp &nbsp
+<br> <br>
+<textarea rows="10" cols="50" name="description"></textarea>
+<br> <br> 
+&nbsp &nbsp &nbsp&nbsp &nbsp<input type="submit" values="Submit">&nbsp &nbsp &nbsp &nbsp &nbsp &nbsp&nbsp &nbsp &nbsp&nbsp &nbsp &nbsp&nbsp &nbsp &nbsp&nbsp &nbsp &nbsp&nbsp &nbsp &nbsp&nbsp &nbsp &nbsp&nbsp &nbsp &nbsp&nbsp &nbsp &nbsp
+<input type="reset" values="Reset">
+
+
+</body>
+</html>
+
+
